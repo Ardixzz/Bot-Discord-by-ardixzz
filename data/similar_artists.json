@@ -1,0 +1,22 @@
+{
+  "hivi!": ["RAN", "Maliq & D'Essentials", "Juicy Luicy", "Jaz", "Rizky Febian", "Yura Yunita", "Kunto Aji"],
+  "ran": ["HIVI!", "Maliq & D'Essentials", "Kunto Aji", "GAC", "Afgan", "Raisa", "Rizky Febian"],
+  "maliq & d'essentials": ["HIVI!", "RAN", "Kunto Aji", "Diskopantera", "Juicy Luicy", "The Groove"],
+  "rizky febian": ["Mahalini", "Juicy Luicy", "Jaz", "HIVI!", "Afgan", "Tiara Andini"],
+  "bernadya": ["Nadin Amizah", "Mahalini", "Tiara Andini", "Feby Putri", "Sal Priadi", "Lyodra", "Ziva Magnolya", "Fabio Asher"],
+  "nadin amizah": ["Bernadya", "Feby Putri", "Sal Priadi", "Pamungkas", "Fourtwnty", "Batavia Collective"],
+  "mahalini": ["Tiara Andini", "Lyodra", "Bernadya", "Ziva Magnolya", "Keisya Levronka", "Fabio Asher", "Rizky Febian"],
+  "tiara andini": ["Lyodra", "Mahalini", "Ziva Magnolya", "Bernadya", "Keisya Levronka", "Yura Yunita"],
+  "tulus": ["Glenn Fredly", "Yura Yunita", "Pamungkas", "Kunto Aji", "Marcell", "Afgan", "Andmesh", "Sal Priadi"],
+  "juicy luicy": ["HIVI!", "Nadin Amizah", "Bernadya", "Sal Priadi", "Feby Putri", "Rizky Febian", "Mahalini"],
+  "feby putri": ["Nadin Amizah", "Fiersa Besari", "Fourtwnty", "Sal Priadi", "Bernadya"],
+  "sal priadi": ["Nadin Amizah", "Bernadya", "Kunto Aji", "Tulus", "Feby Putri"],
+  "pamungkas": ["Tulus", "Fiersa Besari", "Fourtwnty", "Nadin Amizah", "Kunto Aji"],
+  "dewa 19": ["Sheila On 7", "Noah", "Padi", "Gigi", "Slank", "Peterpan", "Jamrud", "KLA Project", "Ungu"],
+  "sheila on 7": ["Dewa 19", "Noah", "Padi", "Ungu", "Wali", "Seventeen", "Ada Band", "J-Rocks"],
+  "noah": ["Peterpan", "Dewa 19", "Sheila On 7", "Nidji", "D'Masiv", "Ungu", "Repvblik"],
+  "peterpan": ["Noah", "Dewa 19", "Sheila On 7", "Nidji", "D'Masiv", "Ungu", "Repvblik"],
+  "slank": ["Dewa 19", "Jamrud", "Boomerang", "Gigi", "Sheila On 7", "Iwan Fals"],
+  "fourtwnty": ["Fiersa Besari", "Payung Teduh", "Nadin Amizah", "Feby Putri", "Kunto Aji"],
+  "fiersa besari": ["Fourtwnty", "Feby Putri", "Payung Teduh", "Nadin Amizah", "Pamungkas"]
+}

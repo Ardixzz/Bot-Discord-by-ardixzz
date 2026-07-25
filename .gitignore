@@ -1,0 +1,12 @@
+.env
+*.db
+*.sqlite3
+*.log
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Temporary & Draft Specs
+update.md
+updatebot.md
