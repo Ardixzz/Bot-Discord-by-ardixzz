@@ -1,20 +1,25 @@
-# 🎵 Discord Voice & Music Bot 24/7 (v2.1.0 Pro Edition)
+# 🎵 Bot Discord Music (v2.1.0 Pro & Public Edition)
 
-[![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Discord.py](https://img.shields.io/badge/discord.py-v2.4%2B-5865F2.svg)](https://github.com/Rapptz/discord.py)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+<div align="center">
 
-Bot Discord Voice & Music 24/7 publik yang cepat, stabil, dan kaya fitur. Dibangun menggunakan **Python 3 (`discord.py` v2.4+)**, **Local `yt-dlp` Processing**, **SQLite (`aiosqlite`)**, dan **Kenium-Style Discord Embed UI Components**.
+[![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue.svg?style=for-the-badge&logo=python)](https://www.python.org/)
+[![Discord.py](https://img.shields.io/badge/Discord.py-v2.4%2B-5865F2.svg?style=for-the-badge&logo=discord)](https://github.com/Rapptz/discord.py)
+[![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
+
+**Bot Discord Voice & Music 24/7 publik yang sangat cepat, hemat resource, dan kaya fitur.**  
+*Dirancang khusus untuk performa tinggi, pemrosesan lokal, dan visual interaktif yang memanjakan pengguna.*
+
+</div>
 
 ---
 
 ## ✨ Fitur Unggulan
 
-- ⚡ **Tier 1 Local `yt-dlp` Resolution Engine**: Pemrosesan audio super cepat langsung di VPS / HomeLab tanpa ketergantungan API pihak ketiga.
-- 🎨 **100% Kenium-Style Discord Embeds**: Seluruh pesan output, notifikasi, error, dan kontrol bot diformat dalam Discord Embeds yang bersih & elegan.
+- ⚡ **Tier 1 Local `yt-dlp` Resolution Engine**: Resolusi audio super cepat langsung di server lokal/HomeLab/VPS tanpa ketergantungan API pihak ketiga yang lambat.
+- 🎨 **100% Kenium-Style Discord Embeds**: Semua pesan output, notifikasi, error, dan kontrol bot diformat dalam Discord Embeds yang bersih, modern, dan sangat premium.
 - ⚡ **Slash Command Autocomplete (`/play query`)**: Menampilkan rekomendasi pilihan 5 lagu secara *real-time* langsung di kolom chat Discord saat mengetik `/play`.
-- 📚 **Spotify Playlist Tracker & Multi-Strategy Parser**: Mendukung Single Track, Playlist, dan Album Spotify tanpa API key resmi, lengkap dengan penanda urutan playlist (`Lagu #X dari Y`).
-- 📖 **3-Page Paginated Help Menu**: Menu bantuan `!help` 3 halaman yang ringkas dengan tombol navigasi `◀️` dan `▶️`.
+- 📚 **Spotify Playlist Tracker & Multi-Strategy Parser**: Mendukung Single Track, Playlist, dan Album Spotify tanpa membutuhkan API key resmi, lengkap dengan penanda urutan playlist (`Lagu #X dari Y`).
+- 📖 **3-Page Paginated Help Menu**: Menu bantuan `!help` interaktif 3 halaman dengan tombol navigasi geser `◀️` dan `▶️`.
 - 📻 **Smart AutoPlay Engine**: Rekomendasi lagu pintar berbasis *Graph Artis Sejenis* (`similar_artists.json`) & *Mood Vibe Alignment*.
 - 📌 **Voice Channel 24/7 Per Server**: Konfigurasi Voice Channel 24/7 khusus per server (`!setchannel [#channel]`).
 - 💾 **Database SQLite Persistence**: Mode 24/7, volume, perulangan, dan autoplay tersimpan permanen di database.
@@ -58,8 +63,8 @@ sudo apt update && sudo apt install -y python3 python3-pip ffmpeg libffi-dev lib
 
 ### 2. Clone Repository & Setup Environment
 ```bash
-git clone https://github.com/username/bot-discord-music.git
-cd bot-discord-music
+git clone https://github.com/Ardixzz/Bot-Discord-by-ardixzz.git
+cd Bot-Discord-by-ardixzz
 
 # Salin template environment file
 cp .env.example .env
